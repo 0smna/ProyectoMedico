@@ -1,0 +1,15 @@
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\bin\Debug\net10.0\ProyectoMedicoBLL.deps.json
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\bin\Debug\net10.0\ProyectoMedicoBLL.dll
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\bin\Debug\net10.0\ProyectoMedicoBLL.pdb
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\bin\Debug\net10.0\ProyectoMedicoDAL.dll
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\bin\Debug\net10.0\ProyectoMedicoDAL.pdb
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\obj\Debug\net10.0\ProyectoMedicoBLL.csproj.AssemblyReference.cache
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\obj\Debug\net10.0\ProyectoMedicoBLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\obj\Debug\net10.0\ProyectoMedicoBLL.AssemblyInfoInputs.cache
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\obj\Debug\net10.0\ProyectoMedicoBLL.AssemblyInfo.cs
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\obj\Debug\net10.0\ProyectoMedicoBLL.csproj.CoreCompileInputs.cache
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\obj\Debug\net10.0\Proyecto.AA62D6A7.Up2Date
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\obj\Debug\net10.0\ProyectoMedicoBLL.dll
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\obj\Debug\net10.0\refint\ProyectoMedicoBLL.dll
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\obj\Debug\net10.0\ProyectoMedicoBLL.pdb
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoBLL\obj\Debug\net10.0\ref\ProyectoMedicoBLL.dll

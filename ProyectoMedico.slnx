@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Pruebas/">
+    <Project Path="ProyectoMedicoTest/ProyectoMedicoTest.csproj" />
+  </Folder>
+  <Project Path="ProyectoMedico/ProyectoMedico.csproj" />
+  <Project Path="ProyectoMedicoBLL/ProyectoMedicoBLL.csproj" />
+  <Project Path="ProyectoMedicoDAL/ProyectoMedicoDAL.csproj" />
+</Solution>

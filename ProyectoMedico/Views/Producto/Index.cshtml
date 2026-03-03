@@ -1,0 +1,33 @@
+﻿@using ProyectoMedicoBLL.Dtos;
+@model List<ProductoDto>
+
+@{
+    ViewData["Title"] = "Producto Page";
+}
+
+<h1>Lista de Productos</h1>
+
+<button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalCrearProducto">
+    Agregar Producto
+</button>
+
+<table id="tblProducto" class="table table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nombre</th>
+            <th>Precio</th>
+            <th>Categoria</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+@await Html.PartialAsync("_Editar")
+@await Html.PartialAsync("_Crear")
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script src="~/js/Producto.js" asp-append-version="true"></script>
+}

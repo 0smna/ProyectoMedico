@@ -1,0 +1,14 @@
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\bin\Debug\net10.0\ProyectoMedicoDAL.deps.json
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\bin\Debug\net10.0\ProyectoMedicoDAL.runtimeconfig.json
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\bin\Debug\net10.0\ProyectoMedicoDAL.dll
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\bin\Debug\net10.0\ProyectoMedicoDAL.pdb
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\obj\Debug\net10.0\ProyectoMedicoDAL.csproj.AssemblyReference.cache
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\obj\Debug\net10.0\ProyectoMedicoDAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\obj\Debug\net10.0\ProyectoMedicoDAL.AssemblyInfoInputs.cache
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\obj\Debug\net10.0\ProyectoMedicoDAL.AssemblyInfo.cs
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\obj\Debug\net10.0\ProyectoMedicoDAL.csproj.CoreCompileInputs.cache
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\obj\Debug\net10.0\ProyectoMedicoDAL.dll
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\obj\Debug\net10.0\refint\ProyectoMedicoDAL.dll
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\obj\Debug\net10.0\ProyectoMedicoDAL.pdb
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\obj\Debug\net10.0\ProyectoMedicoDAL.genruntimeconfig.cache
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoDAL\obj\Debug\net10.0\ref\ProyectoMedicoDAL.dll

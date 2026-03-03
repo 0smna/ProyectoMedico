@@ -1,0 +1,54 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="container mt-5">
+
+    <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold">Sistema de Gestión Médica</h1>
+        <p class="lead text-muted">
+            Administración de Productos y Categorías
+        </p>
+    </div>
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm border-0">
+                <div class="card-body text-center">
+                    <i class="bi bi-box-seam display-4 text-primary"></i>
+                    <h4 class="mt-3">Productos</h4>
+                    <p class="text-muted">
+                        Gestiona los productos del sistema.
+                    </p>
+                    <a asp-controller="Producto" asp-action="Index" class="btn btn-primary">
+                        Ir a Productos
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm border-0">
+                <div class="card-body text-center">
+                    <i class="bi bi-tags display-4 text-success"></i>
+                    <h4 class="mt-3">Categorías</h4>
+                    <p class="text-muted">
+                        Administra las categorías disponibles.
+                    </p>
+                    <a asp-controller="Categoria" asp-action="Index" class="btn btn-success">
+                        Ir a Categorías
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="text-center mt-5">
+        <small class="text-muted">
+            Proyecto desarrollado con ASP.NET Core MVC
+        </small>
+    </div>
+
+</div>

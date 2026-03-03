@@ -1,0 +1,7 @@
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoTest\bin\Debug\net10.0\.msCoverageSourceRootsMapping_ProyectoMedicoTest
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoTest\bin\Debug\net10.0\CoverletSourceRootsMapping_ProyectoMedicoTest
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoTest\obj\Debug\net10.0\ProyectoMedicoTest.csproj.AssemblyReference.cache
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoTest\obj\Debug\net10.0\ProyectoMedicoTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoTest\obj\Debug\net10.0\ProyectoMedicoTest.AssemblyInfoInputs.cache
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoTest\obj\Debug\net10.0\ProyectoMedicoTest.AssemblyInfo.cs
+C:\Users\karao\OneDrive\Masaüstü\7. dönem\Programacion de avanzado web\ProyectoMedico\ProyectoMedicoTest\obj\Debug\net10.0\ProyectoMedicoTest.csproj.CoreCompileInputs.cache
